@@ -1,0 +1,5 @@
+include README.md THIRD_PARTY.md requirements.txt .gitignore
+recursive-include configs *.yaml *.env
+recursive-include scripts *.py *.sh
+recursive-include tests *.py
+global-exclude *.pyc

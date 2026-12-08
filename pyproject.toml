@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graft"
+version = "0.1.0"
+description = "GRAFT: evidence-conditioned LLM reranking"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = ["numpy>=1.23", "pandas>=1.4", "rdkit>=2023.9", "pyarrow>=10"]
+
+[project.optional-dependencies]
+grpo-inference = ["vllm"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
